@@ -1,0 +1,362 @@
+{
+  "abhaId": "91-4821-7390-1104",
+  "bundles": [
+    {
+      "resourceType": "Bundle",
+      "id": "sms-hba1c-demo",
+      "type": "collection",
+      "timestamp": "2026-10-12T10:00:00Z",
+      "entry": [
+        {
+          "fullUrl": "urn:uuid:1e90f40e-d752-4e31-bb7f-d7be270128f0",
+          "resource": {
+            "resourceType": "Patient",
+            "id": "synthetic-patient-58",
+            "identifier": [
+              {
+                "system": "https://healthid.ndhm.gov.in",
+                "value": "91-4821-7390-1104"
+              }
+            ],
+            "active": true,
+            "name": [
+              {
+                "text": "Synthetic Demo Patient"
+              }
+            ]
+          }
+        },
+        {
+          "fullUrl": "urn:uuid:bd3b2b26-65ab-49ae-8071-8787f215d73d",
+          "resource": {
+            "resourceType": "Organization",
+            "id": "sms-hospital-jaipur",
+            "active": true,
+            "name": "SMS Hospital, Jaipur",
+            "address": [
+              {
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "IN"
+              }
+            ]
+          }
+        },
+        {
+          "fullUrl": "urn:uuid:8021ed55-73f7-4e75-91e3-d667f77908b3",
+          "extension": [
+            {
+              "url": "https://medivault.example/fhir/StructureDefinition/record-visibility",
+              "valueCode": "PATIENT_ONLY"
+            }
+          ],
+          "resource": {
+            "resourceType": "Observation",
+            "id": "sms-hba1c-observation",
+            "extension": [
+              {
+                "url": "https://medivault.example/fhir/StructureDefinition/zkp-integer-scale",
+                "valueInteger": 10
+              }
+            ],
+            "status": "final",
+            "category": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                    "code": "laboratory",
+                    "display": "Laboratory"
+                  }
+                ]
+              }
+            ],
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "4548-4",
+                  "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+                }
+              ],
+              "text": "Synthetic HbA1c"
+            },
+            "subject": {
+              "reference": "Patient/synthetic-patient-58"
+            },
+            "effectiveDateTime": "2026-10-12T09:30:00Z",
+            "valueQuantity": {
+              "value": 5.8,
+              "unit": "%",
+              "system": "http://unitsofmeasure.org",
+              "code": "%"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "resourceType": "Bundle",
+      "id": "fortis-vaccine-demo",
+      "type": "collection",
+      "timestamp": "2026-08-03T11:00:00Z",
+      "entry": [
+        {
+          "fullUrl": "urn:uuid:1e90f40e-d752-4e31-bb7f-d7be270128f0",
+          "resource": {
+            "resourceType": "Patient",
+            "id": "synthetic-patient-58",
+            "identifier": [
+              {
+                "system": "https://healthid.ndhm.gov.in",
+                "value": "91-4821-7390-1104"
+              }
+            ],
+            "active": true,
+            "name": [
+              {
+                "text": "Synthetic Demo Patient"
+              }
+            ]
+          }
+        },
+        {
+          "fullUrl": "urn:uuid:648e6c01-e186-41e9-92e8-c5ebfcd4e018",
+          "resource": {
+            "resourceType": "Organization",
+            "id": "fortis-escorts-jaipur",
+            "active": true,
+            "name": "Fortis Escorts, Jaipur",
+            "address": [
+              {
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "IN"
+              }
+            ]
+          }
+        },
+        {
+          "fullUrl": "urn:uuid:b26fc37c-dc71-4780-94c5-a561a461e158",
+          "extension": [
+            {
+              "url": "https://medivault.example/fhir/StructureDefinition/record-visibility",
+              "valueCode": "SHAREABLE"
+            }
+          ],
+          "resource": {
+            "resourceType": "Immunization",
+            "id": "fortis-vaccine-demo",
+            "status": "completed",
+            "vaccineCode": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "871751006",
+                  "display": "Seasonal influenza vaccine"
+                }
+              ],
+              "text": "Synthetic seasonal influenza vaccine"
+            },
+            "patient": {
+              "reference": "Patient/synthetic-patient-58"
+            },
+            "occurrenceDateTime": "2026-08-03",
+            "primarySource": true
+          }
+        }
+      ]
+    },
+    {
+      "resourceType": "Bundle",
+      "id": "apollo-allergy-demo",
+      "type": "collection",
+      "timestamp": "2026-09-10T12:00:00Z",
+      "entry": [
+        {
+          "fullUrl": "urn:uuid:1e90f40e-d752-4e31-bb7f-d7be270128f0",
+          "resource": {
+            "resourceType": "Patient",
+            "id": "synthetic-patient-58",
+            "identifier": [
+              {
+                "system": "https://healthid.ndhm.gov.in",
+                "value": "91-4821-7390-1104"
+              }
+            ],
+            "active": true,
+            "name": [
+              {
+                "text": "Synthetic Demo Patient"
+              }
+            ]
+          }
+        },
+        {
+          "fullUrl": "urn:uuid:a4229313-3ad5-4db4-b425-6c8c0c800a3d",
+          "resource": {
+            "resourceType": "Organization",
+            "id": "apollo-clinic-jaipur",
+            "active": true,
+            "name": "Apollo Clinic, Jaipur",
+            "address": [
+              {
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "IN"
+              }
+            ]
+          }
+        },
+        {
+          "fullUrl": "urn:uuid:e8f853ba-2502-4c62-9b96-595bceca2d57",
+          "extension": [
+            {
+              "url": "https://medivault.example/fhir/StructureDefinition/record-visibility",
+              "valueCode": "SHAREABLE"
+            }
+          ],
+          "resource": {
+            "resourceType": "AllergyIntolerance",
+            "id": "apollo-allergy-demo",
+            "clinicalStatus": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+                  "code": "active",
+                  "display": "Active"
+                }
+              ]
+            },
+            "verificationStatus": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+                  "code": "unconfirmed",
+                  "display": "Unconfirmed"
+                }
+              ]
+            },
+            "type": "allergy",
+            "category": [
+              "environment"
+            ],
+            "code": {
+              "text": "Synthetic demo: seasonal pollen sensitivity"
+            },
+            "patient": {
+              "reference": "Patient/synthetic-patient-58"
+            },
+            "note": [
+              {
+                "text": "Synthetic fixture only; not a clinical record."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "resourceType": "Bundle",
+      "id": "aiims-mental-health-demo",
+      "type": "collection",
+      "timestamp": "2026-11-02T10:30:00Z",
+      "entry": [
+        {
+          "fullUrl": "urn:uuid:1e90f40e-d752-4e31-bb7f-d7be270128f0",
+          "resource": {
+            "resourceType": "Patient",
+            "id": "synthetic-patient-58",
+            "identifier": [
+              {
+                "system": "https://healthid.ndhm.gov.in",
+                "value": "91-4821-7390-1104"
+              }
+            ],
+            "active": true,
+            "name": [
+              {
+                "text": "Synthetic Demo Patient"
+              }
+            ]
+          }
+        },
+        {
+          "fullUrl": "urn:uuid:3e3a8b3c-af39-46c9-839d-56d1a42b2132",
+          "resource": {
+            "resourceType": "Organization",
+            "id": "aiims-jodhpur",
+            "active": true,
+            "name": "AIIMS Jodhpur",
+            "address": [
+              {
+                "city": "Jodhpur",
+                "state": "Rajasthan",
+                "country": "IN"
+              }
+            ]
+          }
+        },
+        {
+          "fullUrl": "urn:uuid:05d1fd92-5a9a-49e4-a726-7d641a792c66",
+          "extension": [
+            {
+              "url": "https://medivault.example/fhir/StructureDefinition/record-visibility",
+              "valueCode": "HIDDEN"
+            }
+          ],
+          "resource": {
+            "resourceType": "ClinicalImpression",
+            "id": "aiims-mental-health-impression",
+            "status": "completed",
+            "subject": {
+              "reference": "Patient/synthetic-patient-58"
+            },
+            "effectiveDateTime": "2026-11-02",
+            "summary": "Synthetic psychiatric consultation; confidential demo content."
+          }
+        },
+        {
+          "fullUrl": "urn:uuid:d5b38fbf-a466-47df-aa1f-195fce99ca23",
+          "extension": [
+            {
+              "url": "https://medivault.example/fhir/StructureDefinition/record-visibility",
+              "valueCode": "HIDDEN"
+            }
+          ],
+          "resource": {
+            "resourceType": "Observation",
+            "id": "aiims-mental-health-observation",
+            "status": "final",
+            "category": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                    "code": "survey",
+                    "display": "Survey"
+                  }
+                ]
+              }
+            ],
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "44249-1",
+                  "display": "PHQ-9 total score"
+                }
+              ],
+              "text": "Synthetic confidential screening score"
+            },
+            "subject": {
+              "reference": "Patient/synthetic-patient-58"
+            },
+            "effectiveDateTime": "2026-11-02",
+            "valueInteger": 4
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+node_modules/
+build/*
+!build/.gitkeep
+build/*.ptau
+__pycache__/
+.pytest_cache/
+.venv/

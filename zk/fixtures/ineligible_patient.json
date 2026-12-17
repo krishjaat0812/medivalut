@@ -1,0 +1,94 @@
+{
+  "resourceType": "Bundle",
+  "id": "sms-hba1c-ineligible",
+  "type": "collection",
+  "timestamp": "2026-10-13T10:00:00Z",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:1e90f40e-d752-4e31-bb7f-d7be270128f0",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "synthetic-patient-58",
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "91-4821-7390-1104"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "text": "Synthetic Demo Patient"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:bd3b2b26-65ab-49ae-8071-8787f215d73d",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "sms-hospital-jaipur",
+        "active": true,
+        "name": "SMS Hospital, Jaipur",
+        "address": [
+          {
+            "city": "Jaipur",
+            "state": "Rajasthan",
+            "country": "IN"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:880e2a56-58b0-48b3-a5ea-a223a5afcd74",
+      "extension": [
+        {
+          "url": "https://medivault.example/fhir/StructureDefinition/record-visibility",
+          "valueCode": "PATIENT_ONLY"
+        }
+      ],
+      "resource": {
+        "resourceType": "Observation",
+        "id": "sms-hba1c-ineligible-observation",
+        "extension": [
+          {
+            "url": "https://medivault.example/fhir/StructureDefinition/zkp-integer-scale",
+            "valueInteger": 10
+          }
+        ],
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "4548-4",
+              "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+            }
+          ],
+          "text": "Synthetic HbA1c"
+        },
+        "subject": {
+          "reference": "Patient/synthetic-patient-58"
+        },
+        "effectiveDateTime": "2026-10-13T09:30:00Z",
+        "valueQuantity": {
+          "value": 6.5,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      }
+    }
+  ]
+}
