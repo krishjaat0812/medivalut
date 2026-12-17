@@ -1,0 +1,6 @@
+.agents/
+.claude/
+.freebuff/
+.cloud-attachments/
+agent/
+skills-lock.json

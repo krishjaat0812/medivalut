@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.db
+storage/*.enc
+tests/_test_storage/
+tests/test_medivault.db
+circuits/node_modules/
+circuits/build/pot_*.ptau
+circuits/build/proofs/
